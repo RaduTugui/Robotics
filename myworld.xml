@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<world>
+
+<robot name="JACO" file="Klampt-examples/data/robots/jaco.rob">
+    <transform>
+      <rotation>0 0 1 0</rotation>
+      <translation>0 -0.5 0.75</translation>
+      <scale value="1.0"/>
+    </transform>
+  </robot>
+
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="5 5 0.05"
+           translation="-1.5 -1.5 0">
+    <display color="0.7 0.5 0.3"/>
+  </terrain>
+
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.6 0.6 0.05"
+           translation="-0.9 -0.3 0.5">
+    <display color="0.2 0.7 0.2"/>
+  </terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="-0.90 -0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="-0.40 -0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="-0.90 0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="-0.40 0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+
+
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.6 0.6 0.05"
+           translation="0.20 -0.3 0.5">
+    <display color="0.2 0.7 0.2"/>
+  </terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="0.20 -0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="0.70 -0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="0.20 0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+  <terrain file="Klampt-examples/data/terrains/cube.off"
+           scale="0.05 0.05 0.48"
+           translation="0.70 0.25 0"><display color="0.4 0.2 0.1"/></terrain>
+
+
+  <rigidObject name="mug1"
+               file="Klampt-examples/data/objects/srimugsmooth.obj"
+               position="0.30 0.00 0.62">
+    <display color="0.0 0.8 0.0"/>
+  </rigidObject>
+
+  <rigidObject name="mug2"
+               file="Klampt-examples/data/objects/srimugsmooth.obj"
+               position="0.45 0.00 0.62">
+    <display color="0.8 0.0 0.0"/>
+  </rigidObject>
+
+  <rigidObject name="mug3"
+               file="Klampt-examples/data/objects/srimugsmooth.obj"
+               position="0.60 0.00 0.62">
+    <display color="0.0 0.8 0.0"/>
+  </rigidObject>
+
+</world>
