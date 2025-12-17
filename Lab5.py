@@ -8,7 +8,7 @@ world = WorldModel()
 if not world.readFile("myworld.xml"):
     raise RuntimeError("Couldn't read myworld.xml")
 
-robot = world.robot("JACO")
+robot = world.robot("Tx90l")
 ee = robot.link(robot.numLinks() - 1)
 
 # Targets (Center of Left Table)
