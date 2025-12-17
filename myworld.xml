@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <world>
 
-<robot name="JACO" file="Klampt-examples/data/robots/jaco.rob">
+<robot name="JACO" file="Klampt-examples/data/robots/tx90l.rob">
     <transform>
       <rotation>0 0 1 0</rotation>
       <translation>0 -0.5 0.75</translation>
